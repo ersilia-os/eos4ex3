@@ -1,0 +1,39 @@
+{
+  "eos_id": "eos4ex3",
+  "slug": "mole-representations",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "extracted",
+  "caveat": "The model was trained on 90% of the stored molecules; the other 10% were used for validation. The split was not published.",
+  "licence_note": "PubChem sets no single licence, hence NOASSERTION, copied from the October record. The authors' MIT licence covers the code.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "superset",
+  "n_trained": 90000,
+  "data_match": "exact",
+  "libraries": [
+    {
+      "name": "pubchem-100k-mole",
+      "status": "stored",
+      "dataset_role": "self-supervised-pretraining",
+      "dataset": "100,000 molecules drawn at random from ChemBERTa's set of 10 million PubChem molecules",
+      "file": "data/pretraining_smiles.csv",
+      "n_rows": 100000,
+      "label_type": "none",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/rolayoalarcon/MolE/blob/f01b5321c41a230cf1046371ffd6f9f9631c51ea/data/pubchem_data/pubchem_100k_random.txt",
+      "data_license": "NOASSERTION",
+      "data_license_basis": "database-terms",
+      "reason": "Unlabelled molecules used to pretrain the MolE network.",
+      "evidence": "Stored file compared with the source: identical. The checkpoint's config.yaml in the authors' repository names this file and valid_size 0.1; paper PMC11986102, Methods.",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
